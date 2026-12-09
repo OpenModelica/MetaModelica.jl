@@ -5,7 +5,7 @@ name: OM.jl integration
 # here cannot break OM.jl unnoticed. The workflow lives in JKRT/OM.jl:
 # .github/workflows/omjl-ci.yml.
 # Changes that cannot affect the code or the tests do not start it: Markdown,
-# docs, license, citation, Jenkins files. `workflow_dispatch` runs it anyway.
+# docs, license, citation. `workflow_dispatch` runs it anyway.
 on:
   pull_request:
     paths-ignore:
@@ -13,7 +13,6 @@ on:
       - 'docs/**'
       - 'LICENSE*'
       - 'CITATION.bib'
-      - '.CI/**'
       - '.gitignore'
   push:
     branches: [master, "1.13"]
@@ -22,7 +21,6 @@ on:
       - 'docs/**'
       - 'LICENSE*'
       - 'CITATION.bib'
-      - '.CI/**'
       - '.gitignore'
   workflow_dispatch:
 
